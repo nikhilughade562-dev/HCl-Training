@@ -1,0 +1,13 @@
+# Compiled Java class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# VS Code / IDE settings
+.vscode/
+.settings/
+.project
+.classpath
